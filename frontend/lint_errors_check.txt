@@ -1,0 +1,5 @@
+
+FILE: C:\for pallo\New folder\sentinel\frontend\src\views\ThreatBoard.jsx
+  L3:8 [ERROR] 'useAppStore' is defined but never used. Allowed unused vars must match /^[A-Z_]/u. (no-unused-vars)
+
+TOTAL_ISSUES: 1

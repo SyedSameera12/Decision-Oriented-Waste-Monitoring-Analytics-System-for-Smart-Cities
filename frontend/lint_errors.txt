@@ -1,0 +1,18 @@
+
+FILE: C:\for pallo\New folder\sentinel\frontend\src\store\appStore.js
+  L3:34 [ERROR] 'get' is defined but never used. (no-unused-vars)
+
+FILE: C:\for pallo\New folder\sentinel\frontend\src\views\AnalystWorkstation.jsx
+  L36:10 [ERROR] 'annoTab' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u. (no-unused-vars)
+  L36:19 [ERROR] 'setAnnoTab' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u. (no-unused-vars)
+
+FILE: C:\for pallo\New folder\sentinel\frontend\src\views\OperationalMap.jsx
+  L7:47 [ERROR] 'acknowledgeAlert' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u. (no-unused-vars)
+  L9:10 [ERROR] 'mapReady' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u. (no-unused-vars)
+  L117:6 [WARN] React Hook useEffect has a missing dependency: 'tracks'. Either include it or remove the dependency array. (react-hooks/exhaustive-deps)
+
+FILE: C:\for pallo\New folder\sentinel\frontend\src\views\ThreatBoard.jsx
+  L34:11 [ERROR] 'alerts' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u. (no-unused-vars)
+  L34:19 [ERROR] 'acknowledgeAlert' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u. (no-unused-vars)
+
+TOTAL_ISSUES: 8
